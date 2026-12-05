@@ -40,7 +40,7 @@ export const categories: Category[] = [
     slug: 'time-tracking-billing',
     description: 'Effortless timers, retainer tracking, and automated invoicing for agencies, consultants, and freelancers.',
     toolExamples: 'Toggl Track, Harvest, Clockify',
-    articleCount: 0,
+    articleCount: 1,
   },
   {
     name: 'CRM & Client Portals',
@@ -80,6 +80,19 @@ export const categories: Category[] = [
 ];
 
 export const articles: ArticleMeta[] = [
+  {
+    slug: 'best-time-tracking-invoicing-tools-freelancers',
+    title: 'Best Time Tracking & Invoicing Tools for Freelancers (2026): Bonsai vs Harvest vs Toggl vs eBillity, Honestly Compared',
+    excerpt: 'There is no single best billing tool for a freelancer — there are four different answers to the same job: track the hour, send the invoice, actually get paid.',
+    category: 'Time Tracking & Billing',
+    categorySlug: 'time-tracking-billing',
+    author: 'Productivity Software Reviews Editorial Team',
+    publishedDate: '2026-12-05',
+    updatedDate: '2026-12-05',
+    updatedDateFormatted: 'Dec 5, 2026',
+    readTime: '12 min read',
+    featured: true,
+  },
   {
     slug: 'best-online-course-platforms-for-beginners',
     title: 'Best Online Course Platforms for Beginners (2026): Teachable vs Podia vs Kajabi vs Thinkific, Honestly Compared',

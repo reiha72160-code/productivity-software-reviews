@@ -1,0 +1,859 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const cta_link = 'https://www.getharvest.com';
+const cta_label = 'Try Harvest free';
+
+const harvestUrl = 'https://www.getharvest.com';
+const bonsaiUrl = 'https://www.hellobonsai.com';
+const ebillityUrl = 'https://www.ebillity.com';
+const togglUrl = 'https://toggl.com';
+const systemeAffiliateUrl = 'https://systeme.io/?sa=sa02859084270bd353464c30d767d5af7f06091e23';
+
+const toc = [
+  { id: 'quick-verdict', label: 'Quick Verdict' },
+  { id: 'the-problem', label: 'The Problem: Three Fears Every Freelancer Who Bills by the Hour Has' },
+  { id: 'what-each-tool-is-for', label: 'What Each Tool Is Actually For' },
+  { id: 'comparison-table', label: 'The Comparison Table' },
+  { id: 'pricing-tool-by-tool', label: 'Pricing, Tool by Tool — With the Real Limits' },
+  { id: 'what-a-year-costs', label: 'What a Year Actually Costs (billing ~$3,000 a month to clients)' },
+  { id: 'pros-and-cons', label: 'Pros & Cons' },
+  { id: 'who-should-use-each', label: "Who Should (and Shouldn't) Use Each" },
+  { id: 'faq', label: 'FAQ' },
+  { id: 'bottom-line', label: 'Bottom Line' },
+];
+---
+
+<ArticleLayout
+  title="Best Time Tracking & Invoicing Tools for Freelancers (2026): Bonsai vs Harvest vs Toggl vs eBillity, Honestly Compared"
+  description="There is no single best billing tool for a freelancer — there are four different answers to the same job: track the hour, send the invoice, actually get paid."
+  category="Time Tracking & Billing"
+  categorySlug="time-tracking-billing"
+  author="Productivity Software Reviews Editorial Team"
+  publishedDate="2026-12-05"
+  updatedDate="2026-12-05"
+  updatedDateFormatted="Dec 5, 2026"
+  readTime="12 min read"
+  toc={toc}
+  cta_link={cta_link}
+  cta_label={cta_label}
+  hideDefaultDisclosure={true}
+>
+  <div class="affiliate-notice" role="note">
+    <strong>Transparency Note:</strong> This comparison is based on hands-on time with the free plans and trials these tools offer, a full audit of each platform's official pricing and documentation, and aggregated feedback from public user reviews and creator communities. If you sign up through links on this page, we may earn a commission at no extra cost to you. See our <a href="/affiliate-disclosure">Affiliate Disclosure</a>.
+  </div>
+
+  <div class="verdict-container">
+    <aside class="best-for-box" aria-label="Quick Verdict">
+      <div class="verdict-ribbon">
+        <span class="ribbon-badge">Quick Verdict</span>
+        <span class="rating-pill">Editorial Ranking (2026)</span>
+      </div>
+
+      <p class="verdict-box-text">
+        There is no single best billing tool for a freelancer — there are four different answers to the same job: track the hour, send the invoice, actually get paid. <a href={harvestUrl} target="_blank" rel="noopener noreferrer"><strong>Harvest</strong></a> is the complete loop at the lowest real entry price — with a payment fee whose percentage it publishes nowhere. <a href={bonsaiUrl} target="_blank" rel="noopener noreferrer"><strong>Bonsai</strong></a> is the whole front office, but its $9 plan cannot send an invoice. <a href={ebillityUrl} target="_blank" rel="noopener noreferrer"><strong>eBillity</strong></a> is the QuickBooks specialist whose payment links wait for Premium. <a href={togglUrl} target="_blank" rel="noopener noreferrer"><strong>Toggl</strong></a> is the best timer here — and its invoicing is a PDF you email yourself.
+      </p>
+
+      <ul class="verdict-ranking-list">
+        <li>
+          🏆 <strong>1. <a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a></strong> — <strong>4.1/5</strong> &middot; The complete loop — one fee it won't publish
+        </li>
+        <li>
+          🥈 <strong>2. <a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a></strong> — <strong>4.0/5</strong> &middot; The whole front office — the $9 plan can't invoice
+        </li>
+        <li>
+          🥉 <strong>3. <a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a></strong> — <strong>3.4/5</strong> &middot; QuickBooks sync for $8 — payments wait for Premium
+        </li>
+        <li>
+          <strong>4. <a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a></strong> — <strong>3.0/5</strong> &middot; Best timer — invoicing is a PDF
+        </li>
+      </ul>
+    </aside>
+
+    {cta_link && (
+      <div class="verdict-cta-after">
+        <a
+          href={cta_link}
+          class="btn btn-primary verdict-cta-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {cta_label} &rarr;
+        </a>
+      </div>
+    )}
+  </div>
+
+  <h2 id="quick-verdict">Quick Verdict</h2>
+
+  <p>
+    There is no single "best" billing tool for a freelancer — there are four different answers to the same job (track the hour, send the invoice, actually get paid), and in 2025–26 all four changed their pricing, their plans, or their owner. Ranked for a solo freelancer or a team of up to five who bills by the hour:
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="Quick Verdict Ranking" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Rank</th>
+          <th scope="col">Tool</th>
+          <th scope="col">Editorial Score</th>
+          <th scope="col">One-line verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><a href={harvestUrl} target="_blank" rel="noopener noreferrer"><strong>Harvest</strong></a></td>
+          <td>4.1 / 5</td>
+          <td>The complete loop — timer, invoice, pay-by-card link, automatic reminders — at the lowest real entry price, with the least transparent bill of the four: a payment fee whose percentage Harvest publishes nowhere, and a new usage-based billing layer on top of the seat price.</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer"><strong>Bonsai</strong></a></td>
+          <td>4.0 / 5</td>
+          <td>The freelancer's whole front office (contracts, proposals, client portal, expenses) with invoicing from the $19 plan and late fees built in — but the $9 headline plan cannot send an invoice at all, and the integrations wait for Premium.</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><a href={ebillityUrl} target="_blank" rel="noopener noreferrer"><strong>eBillity</strong></a></td>
+          <td>3.4 / 5</td>
+          <td>The QuickBooks specialist: two-way QuickBooks sync and real finance-charge late fees even on its $8 plan — but online payment links and automated reminders require Premium, which costs a solo user $40.80/mo once the base fee lands.</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><a href={togglUrl} target="_blank" rel="noopener noreferrer"><strong>Toggl</strong></a></td>
+          <td>3.0 / 5</td>
+          <td>Arguably the best timer here and the cheapest seat — but its "invoicing" is a PDF you download and email yourself. No online payment, no reminders, no late fees: half of this job is still yours.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Best for:</strong> <a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a> — a solo freelancer or tiny team that wants tracking, invoicing and card payments in one tool, starting free. <a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a> — freelancers who also need contracts, proposals and a client portal, and whose clients will pay by ACH. <a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a> — QuickBooks-centred practices that bill time and want the books to sync themselves. <a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a> — anyone whose real problem is the timer itself, and who already invoices somewhere else.<br />
+    <strong>Not for:</strong> anyone who wants invoicing plus email, funnels and selling in one <em>free</em> account — that is a different shape of tool (see the Systeme.io note at the end).
+  </p>
+
+  <h2 id="the-problem">The Problem: Three Fears Every Freelancer Who Bills by the Hour Has (and Pricing Pages Make Worse)</h2>
+  <p>
+    Spend one evening in freelancer communities and the same three posts repeat:
+  </p>
+  <p>
+    <strong>1. "The invoice was $300. Why did $291 arrive — and who took the other $9?"</strong> Because the plan price is only the first meter. Card processing takes 2.9% + 30¢ almost everywhere below — $9.00 on a $300 invoice, $1,080 a year at $3,000 a month in billings. Then the second meters start: Harvest adds its <em>own</em> fee on top of Stripe's for most accounts and does not publish the percentage anywhere (it is "shown during invoice creation"); Bonsai charges 1% for ACH but its pricing page prints no card rate at all; eBillity publishes no processing rates because payments run through your own Stripe account; and Toggl takes nothing because it collects nothing — the invoice is a PDF, and the payment step happens wherever you arrange it. There is no free way to be paid by card. There is only the choice of who holds the meter, and whether they show you the dial.
+  </p>
+  <p>
+    <strong>2. "The invoice is 30 days late. Who is chasing it — me, again?"</strong> This is the question that separates the four more than any feature list. Bonsai turns automated reminders on by default and lets you set a default late fee. Harvest sends automatic reminders on every plan but has no native late-fee feature we could find in its help centre. eBillity has the strongest late-fee machinery here — configurable finance charges, on both of its invoicing plans — but locks <em>automated reminders</em> to Premium. Toggl has neither: its Overdue tab (paid plans) shows you who owes you, and then you go and ask them, yourself, like it's 2009. A tool that tracks your hours but not your receivables has automated the easy half of freelancing.
+  </p>
+  <p>
+    <strong>3. "The timer says 6 hours. The client says it felt like 4. And why did my bill change?"</strong> Time is the one product you sell that the client can argue with, which is why the boring features matter: idle detection (Toggl and Harvest's desktop apps both prompt you to discard idle time), approvals (Harvest gates them to its top tier; eBillity's cheapest plan doesn't have them at all), and reports a client can't poke holes in. Layered on top is the loudest complaint pattern of 2025–26: the deal changing after you built on it. Harvest was acquired and emerged with renamed plans and usage-based billing; Bonsai was acquired by Zoom and renamed every tier; Toggl replaced its flagship product and shrank its free plan from five users to three; eBillity bolted a new entry tier onto the range. The tool you pick is a landlord, and all four landlords just rewrote the lease.
+  </p>
+
+  <h2 id="what-each-tool-is-for">What Each Tool Is Actually For</h2>
+  <div class="data-table-wrapper" role="region" aria-label="What Each Tool Is Actually For" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Job</th>
+          <th scope="col">Best fit here</th>
+          <th scope="col">Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Track time and get invoices paid, all in one place, starting free</td>
+          <td><a href={harvestUrl} target="_blank" rel="noopener noreferrer"><strong>Harvest</strong></a></td>
+          <td>Invoicing on every tier, clients pay by card or ACH from the invoice itself, automatic reminders, expenses and mileage included</td>
+        </tr>
+        <tr>
+          <td>Run the whole freelance front office — contracts, proposals, invoices, portal</td>
+          <td><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer"><strong>Bonsai</strong></a></td>
+          <td>The only tool here with contracts and proposals built in; invoicing, reminders and late fees from the Essentials plan</td>
+        </tr>
+        <tr>
+          <td>Bill time straight into QuickBooks without re-typing anything</td>
+          <td><a href={ebillityUrl} target="_blank" rel="noopener noreferrer"><strong>eBillity</strong></a> (Billing or Premium)</td>
+          <td>Two-way QuickBooks Online sync is the product's reason to exist; finance-charge late fees on both invoicing plans</td>
+        </tr>
+        <tr>
+          <td>Just track time properly, with a team, as cheaply as possible</td>
+          <td><a href={togglUrl} target="_blank" rel="noopener noreferrer"><strong>Toggl</strong></a></td>
+          <td>Free for up to 3 users, idle detection, billable rates from $9 — and invoice PDFs you send yourself</td>
+        </tr>
+        <tr>
+          <td>Invoicing inside an all-in-one that also does email and funnels</td>
+          <td><a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Systeme.io</strong></a></td>
+          <td>All-in-one; covered in our <a href="/blog/systeme-io-review">Systeme.io review</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="comparison-table">The Comparison Table (verified 2026-12-05)</h2>
+  <div class="data-table-wrapper" role="region" aria-label="The Comparison Table" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col"><a href={harvestUrl} target="_blank" rel="noopener noreferrer" class="th-link">Harvest</a></th>
+          <th scope="col"><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer" class="th-link">Bonsai</a></th>
+          <th scope="col"><a href={ebillityUrl} target="_blank" rel="noopener noreferrer" class="th-link">eBillity</a></th>
+          <th scope="col"><a href={togglUrl} target="_blank" rel="noopener noreferrer" class="th-link">Toggl</a></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Monthly cost</strong></td>
+          <td>Free $0; paid from $9/seat/yr-billed ($11 monthly) ⚠️ — plus a usage-billing layer on some plans; an official Harvest page still lists the old Pro at $11/$13.75 (see notes)</td>
+          <td>Basic $15 ($9/yr-billed); Essentials $25 ($19); Premium $39 ($29); Elite $59 ($49, min. 3 users) — all per seat</td>
+          <td>Billing $8/user ($10 monthly), no base fee; Premium $16.80/user + $24/mo base fee ($21 + $30 monthly); Workforce ⚠️ $11.20/user + $17.60 base fee</td>
+          <td>Free $0; Starter $12 ($9/yr-billed); Premium $24 ($16/yr-billed); Enterprise custom — all per user</td>
+        </tr>
+        <tr>
+          <td><strong>Free plan / trial</strong></td>
+          <td>Free plan (1 seat, 2 active projects); 30-day trial, no card</td>
+          <td>No free plan; 7-day trial</td>
+          <td>No free plan; 14-day trial, no card</td>
+          <td>Free plan (up to 3 users); 30-day trials</td>
+        </tr>
+        <tr>
+          <td><strong>Invoicing &amp; online payments</strong></td>
+          <td>Invoicing on every tier; clients pay by card/ACH from the web invoice</td>
+          <td>Invoicing from Essentials ($19); clients pay online; Basic cannot invoice at all</td>
+          <td>Invoicing on Billing &amp; Premium; online payment links/portal are Premium only — Billing only records payments</td>
+          <td>Invoice creation on every plan — as a downloadable PDF. No online payment collection at any price</td>
+        </tr>
+        <tr>
+          <td><strong>Payment fees</strong></td>
+          <td>Stripe: cards 2.9% + 30¢, ACH 0.8% (max $5); PayPal 3.49% + 49¢ — <strong>plus Harvest's own fee on most plans, percentage published nowhere</strong></td>
+          <td>ACH 1% (min. $1) official; cards 2.9% + 30¢ per Bonsai's fee schedule as reproduced by dated sources (not printed on the pricing page); FX 2.5%</td>
+          <td>None published — payments run through your own Stripe/LawPay/CPACharge account, so the processor's rates apply</td>
+          <td>None — there is no payment step inside Toggl</td>
+        </tr>
+        <tr>
+          <td><strong>Late-payment chasing</strong></td>
+          <td>Automatic reminders on all plans; no native late-fee feature found</td>
+          <td>Automated reminders on by default; default late fee (%) configurable</td>
+          <td>Finance-charge late fees on Billing &amp; Premium; automated reminders Premium only; collections follow-up is a separate product (Invoice Tracker)</td>
+          <td>Neither. An Overdue tab on paid plans lists who owes you; chasing is manual</td>
+        </tr>
+        <tr>
+          <td><strong>Accounting sync</strong></td>
+          <td>QuickBooks Online &amp; Xero on paid plans — one-way (invoices/payments only)</td>
+          <td>QuickBooks, Xero, Zapier listed from Premium</td>
+          <td>Two-way QuickBooks Online sync included on Billing (but see the catch); Premium unlocks all integrations (Xero, Sage, ADP, Gusto…)</td>
+          <td>QuickBooks send from Starter — the Toggl invoice and the QuickBooks invoice are not connected afterwards; no native Xero sync</td>
+        </tr>
+        <tr>
+          <td><strong>The catch</strong></td>
+          <td>The bill has a layer you can't price in advance: an unpublished payment fee % plus usage-based charges, on a pricing page whose own site contradicts it</td>
+          <td>The $9 plan is a timer with a CRM, not a billing tool; integrations and branding removal wait for Premium; the tax tool is now a paid add-on</td>
+          <td>The $8 plan can't take a payment online or remind anyone; the plan that can costs a solo user $40.80/mo; eBillity's own pages disagree about Billing's QuickBooks access</td>
+          <td>The best timer here can't collect a dollar: no payments, no reminders, no late fees, expenses wait for Premium</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="pricing-tool-by-tool">Pricing, Tool by Tool — With the Real Limits</h2>
+
+  <h3><a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a> — the complete loop, with a meter you can't read</h3>
+  <p>
+    Harvest is the only tool here where the whole job lives in one place from the free plan up: timers and timesheets, expenses (mileage included, as a per-mile expense category), invoicing on every tier, and a web invoice the client can pay by card or ACH without a Harvest account. The free plan is real but small — <strong>1 seat and 2 active projects</strong> — and it cannot send an invoice by email or export a PDF until you connect Stripe. Paid plans start from <strong>$9 per seat/month billed annually ($11 monthly)</strong> under the current Teams naming, with Enterprise above it; the 30-day trial needs no card. Automatic late-invoice reminders are built in and not plan-gated. QuickBooks Online and Xero sync switch on with a paid plan, and both are one-way: invoices and payments copy across, time and expenses only ride along as invoice lines.
+  </p>
+  <p>
+    Fine print worth knowing: <strong>Harvest adds its own fee on top of Stripe's processing</strong> for every account not on its Premium or Unlimited usage plans — and the percentage appears nowhere on its site; Harvest's help centre says only that it is "shown during invoice creation." On top of that, paid plans now come in usage-billed flavours (a seat price plus charges for invoices, projects, clients and tasks above an allowance) whose per-unit rates are likewise unpublished, and Harvest's own site currently disagrees with itself about the seat price: the pricing page's price headers and an official landing page still showing the pre-restructure Pro plan at $11/seat billed annually have not caught up with each other. The features a growing team actually needs — timesheet approvals, profitability reporting, unlimited custom reports (capped at four below the top tier), SSO — wait for the top tier. And since the 2025 acquisition, long-time users report renewal increases arriving on 30 days' notice; treat the current price as a first-year price, not a permanent one. You can pass the online payment fee through to the client at checkout — the one fee lever Harvest does document.
+  </p>
+
+  <h3><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a> — the front office, where the cheap plan can't invoice</h3>
+  <p>
+    Bonsai is not really a time tracker with invoicing bolted on; it is a freelancer's front office — proposals, contracts, a client portal, scheduling, forms — in which time tracking and invoicing are citizens. The catch is in the staircase. <strong>Basic ($15/mo, $9 billed annually)</strong> tracks time and manages clients and projects, but <strong>cannot send an invoice at all</strong>. The honest entry price is <strong>Essentials ($25/$19)</strong>, which adds invoices and payments, proposals and contracts, the client portal and expense tracking. <strong>Premium ($39/$29)</strong> adds the integrations (QuickBooks, Xero, Zapier) and removes Bonsai's branding; <strong>Elite ($59/$49, three users minimum)</strong> adds timesheet locking, expense markup and custom roles. The trial is 7 days. Automated invoice reminders are on by default, a default late fee (a percentage you set) is built in, and ACH payments cost a published <strong>1%</strong> — the cheapest documented way to be paid in this comparison, if your clients will use it.
+  </p>
+  <p>
+    Fine print worth knowing: Bonsai's pricing page prints <strong>no card rate at all</strong> — the 2.9% + 30¢ figure in our table comes from its help-centre fee schedule as reproduced by multiple dated sources, not from the pricing page, and Bonsai Payments is only available in the US, UK, Canada and Australia (elsewhere you route through your own Stripe or PayPal). International invoices carry a 2.5% FX fee. New Bonsai Payments accounts report standard payouts taking 7–10 business days before settling into a 2–4 day rhythm — a cash-flow fact, not a footnote, if you bill monthly. The tax tool that long-time users remember as included is now a separate paid add-on. And Bonsai is now "a Zoom company" (the acquisition closed in December 2025), with every plan renamed since the reviews you may have read — Basic/Essentials/Premium/Elite replaced Starter/Professional/Business — so check the date on any Bonsai pricing you find elsewhere.
+  </p>
+
+  <h3><a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a> — the QuickBooks specialist, priced like a payroll tool</h3>
+  <p>
+    eBillity's Time Tracker comes in three editions that are really two different products. <strong>Billing ($8/user/mo billed annually, $10 monthly, no base fee)</strong> is the freelancer one: timers, timesheets, invoicing, expense reports, finance-charge late fees — and, per eBillity's current help centre, <strong>two-way QuickBooks Online sync included</strong>, which no rival here matches at any price: clients, projects, time, expenses, invoices and payments flow both ways. <strong>Workforce</strong> is employee time tracking for payroll (GPS, geofencing, scheduling, kiosk) and has <strong>no invoicing at all</strong>. <strong>Premium ($16.80/user/mo plus a $24/mo base fee, billed annually)</strong> stacks both products and adds the pieces Billing lacks: online payment links and a client portal (through your own Stripe account), automated invoice reminders, multi-level approvals, job costing and every integration eBillity offers (QuickBooks Desktop, Xero, Sage, ADP, Gusto and more). The trial is 14 days, no card; there is no free plan.
+  </p>
+  <p>
+    Fine print worth knowing: the base fee is the story. Premium's headline $16.80 is per user, but a solo freelancer pays <strong>$40.80/mo</strong> ($16.80 + $24) — the base fee only dilutes as you add seats (three users: $24.80 each). On Billing, the plan that costs $8, you cannot send a client a payment link and the tool will not remind them for you; it records payments you collect elsewhere. eBillity publishes <strong>no processing rates</strong> — online payments run through your own Stripe (or LawPay/CPACharge) account, so the processor's rates are yours. And eBillity's own pages currently disagree about its best feature: the Billing product page's FAQ still says QuickBooks requires Premium, while its help centre and its own Harvest-comparison page say two-way sync is included in Billing. We have followed the help centre — it is the newer, more detailed source — but confirm it in the trial before you build on it. Follow-up on unpaid invoices beyond reminders is a separate eBillity product, Invoice Tracker, whose price is not published.
+  </p>
+
+  <h3><a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a> — the best timer in the room, and half a billing tool</h3>
+  <p>
+    Toggl is what the other three are not: a timer people genuinely like, with idle detection that asks before it bills your lunch, a free plan for up to <strong>3 users</strong>, and paid plans from <strong>$9/user/mo billed annually ($12 monthly)</strong> for Starter and <strong>$16 ($24 monthly)</strong> for Premium. Billable rates, rounding and saved reports start at Starter; approvals, scheduled reports and profitability wait for Premium; the public API is not paywalled at all. In September 2026 Toggl made a new product — just "Toggl" — its flagship; Toggl Track remains available and supported for existing users with no sunset date, and the prices above are the current list new sign-ups see. What Toggl calls invoicing exists on every plan, and it is exactly this: build an invoice from your tracked time, <strong>download the PDF, and send it to your client yourself</strong>. On the free plan the amounts are typed in by hand and the PDF carries a "Made with Toggl" footer.
+  </p>
+  <p>
+    Fine print worth knowing: there is <strong>no online payment collection at any price</strong> — no card link, no ACH, no processing fee, because there is no payment step; your client pays by whatever bank details you print on the PDF, and you mark the invoice paid by hand when the money lands (classic Track cannot even do that — its own help centre suggests tagging entries "paid" as the workaround). There are no automated reminders and no late fees; an Overdue tab on paid plans lists who owes you, which is a to-do list, not a collections department. Expenses and mileage exist only on Premium in the new product (classic Track has none). The QuickBooks route (Starter+) sends an invoice into QuickBooks Online, after which "the Track invoice and the QuickBooks invoice are not directly connected" — edit one and the other never knows. Billing is per <em>license</em>, not per person: remove a team member and the vacant license keeps billing until an admin deletes it. And the free plan is quietly shrinking — five users became three, and free organizations created since June 2026 have a monthly report-views limit.
+  </p>
+
+  <h3>The all-in-one alternative: <a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow">Systeme.io</a></h3>
+  <p>
+    If your "invoicing" is really the checkout at the end of a funnel — a course, a coaching package, a paid community — none of the four above is shaped for it: they bill <em>hours</em>, and the selling machinery lives elsewhere. Systeme.io's free plan covers invoicing through its funnels and payments alongside email for up to 2,000 contacts and one online course, with <strong>0% platform transaction fees</strong> — card processing still applies, as it does everywhere. Its time tracking is nonexistent and its invoices are product checkouts, not hourly billing — that trade is the whole story. Full breakdown in our <a href="/blog/systeme-io-review">Systeme.io review</a>; if the client work is really a course-and-coaching audience, our <a href="/blog/best-online-course-platforms-for-beginners">online course platform comparison</a> covers the selling half of that stack.
+  </p>
+
+  <h2 id="what-a-year-costs">What a Year Actually Costs (billing ~$3,000 a month to clients)</h2>
+  <p>
+    The only honest way to compare a per-seat price with a per-invoice fee: run one scenario through all four. Assumptions: a solo freelancer billing ~$3,000/month ($36,000/year) across ~10 invoices a month (120/year), clients paying by card, plans billed annually. Card processing at 2.9% + $0.30 comes to $1,080 a year — the toll nobody escapes, except by not collecting inside the tool at all.
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="What a Year Actually Costs" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Tool &amp; plan</th>
+          <th scope="col">Plan cost / yr</th>
+          <th scope="col">Processing / yr</th>
+          <th scope="col">Total cost / yr</th>
+          <th scope="col">You keep</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a> Starter</td>
+          <td>$108</td>
+          <td>$0 — no payment step exists</td>
+          <td><strong>$108</strong></td>
+          <td>$35,892 — minus the hours you spend sending PDFs and chasing them</td>
+        </tr>
+        <tr>
+          <td><a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a> Teams ⚠️</td>
+          <td>$108</td>
+          <td>$1,080 + Harvest's own fee (unpublished %)</td>
+          <td><strong>≥ $1,188</strong></td>
+          <td>≤ $34,812 — the exact figure is unknowable in advance</td>
+        </tr>
+        <tr>
+          <td><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a> Essentials</td>
+          <td>$228</td>
+          <td>$1,080 ⚠️</td>
+          <td><strong>$1,308</strong></td>
+          <td>$34,692</td>
+        </tr>
+        <tr>
+          <td><a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a> Premium</td>
+          <td>$490</td>
+          <td>$1,080 (via your own Stripe)</td>
+          <td><strong>≈ $1,570</strong></td>
+          <td>≈ $34,430</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Read the table the way a freelancer should: Toggl's row is cheapest because the payment step — and the chasing, and the reconciling — happens outside it, on your time. Harvest's row carries the only total in this comparison that cannot be finished: its seat price matches Toggl's, but Harvest's own payment fee is a percentage it declines to publish, and usage-based charges may sit on top; we have used the current $9 seat price reported consistently by dated sources, while noting an official Harvest page still lists the old Pro plan at $132/yr. Bonsai's row assumes cards; if your clients will pay by ACH instead, its published 1% makes the processing $360 and the year <strong>$588</strong> — the cheapest <em>collecting</em> year here. eBillity's invoicing-only Billing plan is $96/yr, but it cannot take a payment online, so the like-for-like row is Premium: $490 of plan (one user plus the base fee) before Stripe takes the same $1,080 through your own account. Add people and the maths moves: at three seats, Bonsai Essentials is $684/yr, Harvest ⚠️ and Toggl are $324/yr, and eBillity Premium is $893/yr — but its base fee now spreads to $24.80 per user, the only plan here that gets <em>fairer</em> as you grow.
+  </p>
+
+  <h2 id="pros-and-cons">Pros &amp; Cons</h2>
+
+  <h3><a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a></h3>
+  <section class="pros-cons-section" aria-label="Harvest Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>The complete loop in one tool: timers, invoicing on every tier, pay-by-card/ACH from the invoice, automatic reminders.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>A real free plan (1 seat, 2 projects) and a 30-day, no-card trial — the lowest-risk start here.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Expenses and mileage included on every tier; QuickBooks Online and Xero sync on paid plans.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>You can pass the online payment fee through to the client at checkout.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Harvest's own payment fee is a percentage published nowhere — it appears during invoice creation, after you've committed.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Usage-based billing now sits on top of the seat price with unpublished per-unit rates; reviewers report surprise bills and steep renewal increases since the 2025 acquisition.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Approvals, profitability reporting, unlimited custom reports and SSO are gated to the top tier; reports are capped at four below it.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>QuickBooks/Xero sync is one-way and carries invoices only — time and expenses do not sync as themselves.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a></h3>
+  <section class="pros-cons-section" aria-label="Bonsai Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Contracts, proposals, a client portal and scheduling alongside tracking and invoicing — the broadest freelancer tool here.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Automated reminders on by default, plus a configurable default late fee — the chasing is genuinely built in.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Published ACH rate of 1% — at $3,000/mo in billings that's $720/yr cheaper than paying by card.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Time tracking is included on every plan, with unlimited clients and projects.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>The $9 Basic plan cannot send an invoice; the honest entry price for billing is $19/mo billed annually.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>QuickBooks/Xero/Zapier integrations and branding removal wait for Premium ($29); the tax tool is now a separate paid add-on.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>The pricing page prints no card rate; new Bonsai Payments accounts report 7–10 business days for early payouts.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Now owned by Zoom (closed December 2025) with every tier renamed — long-term users report cumulative price rises well above 150% over the product's life.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a></h3>
+  <section class="pros-cons-section" aria-label="eBillity Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Two-way QuickBooks Online sync — the deepest accounting integration here, included on the $8 Billing plan per the current help centre.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Real finance-charge late fees (your rate, your grace period) on both invoicing plans, not just the top one.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Expenses with markup and receipt photos included on Billing and Premium; every integration unlocked on Premium at no extra cost.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>The cheapest invoicing seat here: $8/user/mo billed annually, no base fee, on Billing.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Online payment links, the client portal and automated reminders all require Premium — $40.80/mo for a solo user once the base fee lands.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Workforce, the middle product, has no invoicing at all; the range is easy to buy wrong (checkout preselects Premium on annual billing).</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>eBillity's own pages contradict each other on whether Billing includes QuickBooks sync; G2 reviewers report recurring sync errors and slower support.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>No idle detection, no published processing rates, and collections follow-up is a separate product with no published price.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a></h3>
+  <section class="pros-cons-section" aria-label="Toggl Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>The best pure timer here: idle detection, timeline, calendar auto-tracking, and a free plan for up to 3 users.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Billable rates, rounding and QuickBooks send from $9/user/mo; the public API is free on every plan.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>No per-payment fees of any kind — because Toggl never touches your money.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>30-day trials, and Toggl Track remains supported for existing users with no forced migration or sunset date.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Invoicing is a PDF you download and email yourself; there is no online payment collection at any price.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>No automated reminders and no late fees; paid status is tracked by hand (in classic Track, by a tag).</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Expenses and mileage wait for Premium in the new product and don't exist in classic Track; approvals and scheduled reports are Premium too.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>The free plan shrank from 5 users to 3, new free organizations have a report-views limit, and vacant licenses keep billing after a member leaves.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h2 id="who-should-use-each">Who Should (and Shouldn't) Use Each</h2>
+  <p>
+    <strong>Choose <a href={harvestUrl} target="_blank" rel="noopener noreferrer">Harvest</a> if</strong> you want one tool that tracks, invoices and collects, you want to start free, and you can live with checking the actual fee on your first invoice before you send the second. <strong>Skip Harvest if</strong> an unpriceable bill bothers you more than a higher known one — its own payment fee and its usage charges are both real, and neither is published.
+  </p>
+  <p>
+    <strong>Choose <a href={bonsaiUrl} target="_blank" rel="noopener noreferrer">Bonsai</a> if</strong> your bottleneck is the whole client workflow — proposals, contracts, a portal, invoices — and your clients will pay by ACH, where Bonsai's published 1% beats everyone's card maths. <strong>Skip Bonsai if</strong> you only need a timer and an invoice: you'd be paying Essentials prices for a front office you never open, and the integrations you eventually want sit two tiers up.
+  </p>
+  <p>
+    <strong>Choose <a href={ebillityUrl} target="_blank" rel="noopener noreferrer">eBillity</a> if</strong> QuickBooks is the centre of your admin and two-way sync is worth more than a payment link — or if you bill professional clients who respect a finance charge. <strong>Skip eBillity if</strong> you're solo and need clients to pay online: the plan that does it costs $40.80/mo before you've billed an hour, and you should confirm the Billing plan's QuickBooks access in the trial, because eBillity's own pages disagree about it.
+  </p>
+  <p>
+    <strong>Choose <a href={togglUrl} target="_blank" rel="noopener noreferrer">Toggl</a> if</strong> the tracking itself is the problem — a small team, messy hours, clients who query timesheets — and you already have a way to invoice and get paid. <strong>Skip Toggl if</strong> getting paid is the problem: it will time your work beautifully and then hand you a PDF and wish you luck.
+  </p>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3>Is there a genuinely free way to track time and invoice?</h3>
+      <p>
+        Two half-answers. Harvest's free plan tracks and invoices for one person on two projects — but you can't email an invoice or export a PDF until you connect Stripe, and online payments carry Harvest's own fee on top of Stripe's. Toggl's free plan tracks for up to three users and creates invoice PDFs — which you send and chase yourself. A free plan that <em>collects</em> money for you does not exist here; Bonsai and eBillity offer trials (7 and 14 days) instead.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What does it actually cost to get paid by card?</h3>
+      <p>
+        At $3,000 a month in billings, card processing at 2.9% + 30¢ is $1,080 a year on ~10 invoices a month — before the tool's own charges. On top of that: Harvest adds a fee of its own on most plans (percentage unpublished), Bonsai adds nothing on its own payments rail beyond the processing (and charges a published 1% for ACH), eBillity adds nothing because payments run through your own Stripe account, and Toggl adds nothing because it never touches the payment. The two published ways to cut the toll are Bonsai's 1% ACH ($360/yr at this volume) and Harvest's option to pass the fee through to the client.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Who chases a late invoice for me?</h3>
+      <p>
+        Bonsai, most completely: reminders are on by default and a default late fee is built in. Harvest sends automatic reminders on every plan but has no native late-fee feature we could find. eBillity applies proper finance charges on both invoicing plans, but automated reminders require Premium, and dedicated collections follow-up is a separate product. Toggl does none of it — its Overdue tab tells <em>you</em> who to chase.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Can I sync with QuickBooks?</h3>
+      <p>
+        Yes, four different ways. eBillity syncs two-way with QuickBooks Online — the deepest integration here — included on Billing per its help centre (its product page disagrees; verify in the trial), with every other integration unlocked on Premium. Harvest and Bonsai copy invoices (and payments) one-way into QuickBooks Online and Xero — Harvest on any paid plan, Bonsai from Premium. Toggl sends an invoice into QuickBooks from Starter up, after which the two copies are strangers.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Why do other articles quote completely different prices for these tools?</h3>
+      <p>
+        Because they are quoting last year. Harvest was acquired in 2025 and renamed its plans (Pro became Teams, Premium became Enterprise) while adding usage-based billing — and Harvest's own site still shows both price lists in different places. Bonsai was acquired by Zoom and renamed every tier. Toggl replaced its flagship product in September 2026 and cut its free plan from five users to three. eBillity added a new entry tier. Any comparison listing a $17 Bonsai Starter, an $11 Harvest Pro as the current price, or a five-user Toggl free plan is describing tools that no longer take new customers on those terms. Check the date on the review before the prices in it.
+      </p>
+    </div>
+  </div>
+
+  <h2 id="bottom-line">Bottom Line</h2>
+  <p>
+    For a freelancer, the decision is not "which tracker is best" but "how much of the road from <em>hour worked</em> to <em>money in the bank</em> do you want the tool to drive." Harvest drives all of it and starts free — and is the only vendor here that won't tell you in advance what one stretch of the road costs. Bonsai drives all of it too, plus the contracts and proposals before the work starts, at a higher honest entry price and the cheapest published ACH toll. eBillity drives the accounting stretch better than anyone and charges finance fees like a grown-up, but makes a solo user pay a team-sized base fee for a payment link. Toggl drives the first stretch — the timer — better than anyone, and then gets out and waves.
+  </p>
+  <p>
+    Start where your actual pain lives, read the fee on your first real invoice before you send the second, and let outgrowing your first tool be the good problem it is supposed to be.
+  </p>
+  <p>
+    <a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Try Systeme.io free &rarr;</strong></a> — the free all-in-one alternative covered above, if your "invoicing" is really a funnel checkout for courses and coaching rather than hourly billing.
+  </p>
+</ArticleLayout>
+
+<style>
+  .verdict-container {
+    margin: 1.5rem 0 2.25rem;
+  }
+
+  .best-for-box {
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-primary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
+
+  .verdict-ribbon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .ribbon-badge {
+    background-color: var(--accent-primary);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+  }
+
+  .rating-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .verdict-box-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 1.15rem;
+  }
+
+  .verdict-ranking-list {
+    list-style: none;
+    padding: 0.9rem 1.1rem;
+    margin: 0;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .verdict-ranking-list li {
+    margin: 0;
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    line-height: 1.45;
+  }
+
+  .verdict-cta-after {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .verdict-cta-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.98rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .th-link {
+    color: #FFFFFF;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .th-link:hover {
+    color: #A7F3D0;
+  }
+
+  .pros-cons-section {
+    margin: 1rem 0 2rem;
+  }
+
+  .pros-cons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .pc-box {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .pros-box {
+    border-top: 4px solid var(--accent-emerald);
+  }
+
+  .cons-box {
+    border-top: 4px solid var(--accent-red);
+  }
+
+  .pc-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .pc-header h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .pc-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .pros-icon {
+    background-color: #D1FAE5;
+    color: #065F46;
+  }
+
+  .cons-icon {
+    background-color: #FEE2E2;
+    color: #991B1B;
+  }
+
+  .pc-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .pc-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+
+  .pc-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  .pc-bullet {
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    flex-shrink: 0;
+  }
+
+  .pro-bullet {
+    color: var(--accent-emerald);
+  }
+
+  .con-bullet {
+    color: var(--accent-red);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1.25rem 0 2rem;
+  }
+
+  .faq-item {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.08rem;
+    color: var(--text-primary);
+  }
+
+  .faq-item p {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  @media (max-width: 680px) {
+    .pros-cons-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
