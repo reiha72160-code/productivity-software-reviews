@@ -1,0 +1,899 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const cta_link = 'https://payhip.com';
+const cta_label = 'Try Payhip free';
+
+const payhipUrl = 'https://payhip.com';
+const kofiUrl = 'https://ko-fi.com';
+const fourthwallUrl = 'https://fourthwall.com';
+const sellfyAffiliateUrl = 'https://sellfy.com?via=hayato-tsuksgoshi';
+const systemeAffiliateUrl = 'https://systeme.io/?sa=sa02859084270bd353464c30d767d5af7f06091e23';
+
+const toc = [
+  { id: 'quick-verdict', label: 'Quick Verdict' },
+  { id: 'the-problem', label: 'The Problem: Three Fears Every Beginner Selling a First Download Has' },
+  { id: 'what-each-tool-is-for', label: 'What Each Tool Is Actually For' },
+  { id: 'comparison-table', label: 'The Comparison Table' },
+  { id: 'pricing-tool-by-tool', label: 'Pricing, Tool by Tool — With the Real Limits' },
+  { id: 'what-a-year-costs', label: 'What a Year Actually Costs (selling $500 a month of downloads)' },
+  { id: 'pros-and-cons', label: 'Pros & Cons' },
+  { id: 'who-should-use-each', label: "Who Should (and Shouldn't) Use Each" },
+  { id: 'faq', label: 'FAQ' },
+  { id: 'bottom-line', label: 'Bottom Line' },
+];
+---
+
+<ArticleLayout
+  title="Selling Digital Products Beyond Gumroad (2026): Payhip vs Ko-fi vs Fourthwall vs Sellfy, Honestly Compared"
+  description="Beyond the famous four there is a second shelf of digital product platforms — less written about, and at beginner volumes cheaper than every tool in the big comparison."
+  category="Digital Products"
+  categorySlug="digital-products"
+  author="Productivity Software Reviews Editorial Team"
+  publishedDate="2026-12-10"
+  updatedDate="2026-12-10"
+  updatedDateFormatted="Dec 10, 2026"
+  readTime="12 min read"
+  toc={toc}
+  cta_link={cta_link}
+  cta_label={cta_label}
+  hideDefaultDisclosure={true}
+>
+  <div class="affiliate-notice" role="note">
+    <strong>Transparency Note:</strong> This comparison is based on hands-on time with the free plans and trials these tools offer, a full audit of each platform's official pricing and documentation, and aggregated feedback from public user reviews and creator communities. If you sign up through links on this page, we may earn a commission at no extra cost to you. See our <a href="/affiliate-disclosure">Affiliate Disclosure</a>.
+  </div>
+
+  <div class="verdict-container">
+    <aside class="best-for-box" aria-label="Quick Verdict">
+      <div class="verdict-ribbon">
+        <span class="ribbon-badge">Quick Verdict</span>
+        <span class="rating-pill">Editorial Ranking (2026)</span>
+      </div>
+
+      <p class="verdict-box-text">
+        Beyond the famous four there is a second shelf of digital product platforms — less written about, and at beginner volumes cheaper than every tool in the big comparison. <a href={payhipUrl} target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a> is the beginner's default: free, every feature unlocked, tax mostly handled. <a href={fourthwallUrl} target="_blank" rel="noopener noreferrer"><strong>Fourthwall</strong></a> is the only true merchant of record — digital is its side door. <a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Sellfy</strong></a> is the most complete storefront, priced like it. <a href={kofiUrl} target="_blank" rel="noopener noreferrer"><strong>Ko-fi</strong></a> is the friendliest link-in-bio — and the thinnest shop.
+      </p>
+
+      <ul class="verdict-ranking-list">
+        <li>
+          🏆 <strong>1. <a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a></strong> — <strong>4.3/5</strong> &middot; Free forever — tax mostly handled, payouts instant
+        </li>
+        <li>
+          🥈 <strong>2. <a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a></strong> — <strong>3.9/5</strong> &middot; True merchant of record — digital is the side door
+        </li>
+        <li>
+          🥉 <strong>3. <a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a></strong> — <strong>3.7/5</strong> &middot; The real storefront — rent before your first sale
+        </li>
+        <li>
+          <strong>4. <a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a></strong> — <strong>3.5/5</strong> &middot; Friendliest link-in-bio — thinnest shop
+        </li>
+      </ul>
+    </aside>
+
+    {cta_link && (
+      <div class="verdict-cta-after">
+        <a
+          href={cta_link}
+          class="btn btn-primary verdict-cta-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {cta_label} &rarr;
+        </a>
+      </div>
+    )}
+  </div>
+
+  <h2 id="quick-verdict">Quick Verdict</h2>
+
+  <p>
+    If you have read our <a href="/blog/best-platforms-to-sell-digital-products">comparison of the famous four</a> — Gumroad, Stan Store, Podia, Lemon Squeezy — you know the shape of that market: high fees, payout gates, and one platform shutting down. These four are the second shelf: less famous, less written about, and at beginner volumes, cheaper than every tool in that article. Ranked for a beginner making their first digital-product sales (ebooks, templates, downloads, printables):
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="Quick Verdict Ranking" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Rank</th>
+          <th scope="col">Tool</th>
+          <th scope="col">Editorial Score</th>
+          <th scope="col">One-line verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td><a href={payhipUrl} target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a></td>
+          <td>4.3 / 5</td>
+          <td>The beginner's default beyond Gumroad: free forever, every feature unlocked on the free plan, instant payouts, and the tax admin mostly handled for you — EU/UK VAT, US and Canadian sales tax. The take is 5% plus your processor's fee, and the sudden-account-closure complaints in its reviews are real.</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer"><strong>Fourthwall</strong></a></td>
+          <td>3.9 / 5</td>
+          <td>The only true merchant of record here — sales tax, VAT, refunds and chargebacks are Fourthwall's problem, not yours — but digital is the side door of a merch shop: file-based "courses", a 1 GB-per-listing cap, and monthly payouts behind a $25 gate.</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Sellfy</strong></a></td>
+          <td>3.7 / 5</td>
+          <td>The most complete storefront of the four — email marketing built in, upsells, your own affiliate program on the higher plans — priced like it: rent before your first sale, a free trial whose checkout is switched off, and a $10,000-a-year sales cap on the starter plan.</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td><a href={kofiUrl} target="_blank" rel="noopener noreferrer"><strong>Ko-fi</strong></a></td>
+          <td>3.5 / 5</td>
+          <td>The friendliest link-in-bio page in the business, with instant payouts and no minimums — but as a shop it is the thinnest tool here: 5% buys you a storefront with no tax help, no bulk email and no custom domain.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Best for:</strong> <a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a> — a beginner who wants to sell a first ebook or template this week, free, without becoming their own tax department. <a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a> — creators who also sell (or plan to sell) merch, and anyone who wants tax and refunds to be somebody else's job. <a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a> — sellers who already have an audience and want a real storefront with email built in from day one. <a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a> — creators whose living is tips and memberships, with a small shop riding along.<br />
+    <strong>Not for:</strong> anyone who wants courses, email, funnels and selling inside one <em>free</em> account — that is a different shape of tool (see the Systeme.io note at the end).
+  </p>
+
+  <h2 id="the-problem">The Problem: Three Fears Every Beginner Selling a First Download Has (and Pricing Pages Make Worse)</h2>
+  <p>
+    Spend one evening in creator communities and the same three posts repeat:
+  </p>
+  <p>
+    <strong>1. "The price was $25. Why did $22.73 arrive — and who took the other $2.27?"</strong> Because almost every platform here charges two meters, not one. The platform takes its cut — 5% on the free plans of Payhip, Ko-fi and Fourthwall — and then your payment processor takes its own (Stripe's standard 2.9% + 30¢ is $1.03 on a $25 sale), because on three of these four tools the money runs through <em>your</em> Stripe or PayPal account. Sellfy is the exception that proves the rule: 0% platform fee, but $22–$29 a month of rent before you have sold anything. And Fourthwall adds a wrinkle nobody else has: its 5% is calculated on the <em>list price before discounts</em>, so a promo code shrinks your payout but not its fee. There is no free way to be paid. There is only the choice of which meters you can see.
+  </p>
+  <p>
+    <strong>2. "A customer in Germany bought my ebook. Do I owe VAT to Germany?"</strong> This is the question that separates the four more than any feature list, and the answers are genuinely different. Fourthwall is the merchant of record: it calculates, collects and remits sales tax and VAT itself, and handles your refunds. Payhip is one step down: it acts as your reseller for digital EU/UK VAT and, since July 2026, handles US sales tax and Canadian GST/HST/PST the same way — but the money still flows through your own processor account, and anything outside those regions is yours. Ko-fi and Sellfy are explicit that <strong>you</strong> are the merchant of record. Sellfy at least calculates EU VAT for you and exports the MOSS report; Ko-fi gives you a box to type a tax rate into, and hands you the full amount to remit yourself. A beginner's first international sale should not come with a tax registration. On two of these tools, it does.
+  </p>
+  <p>
+    <strong>3. "When do I actually get the money — and will my shop still exist next month?"</strong> Payhip, Ko-fi and Sellfy all pay instantly into your own Stripe or PayPal — no platform threshold, no waiting for a payout day (your processor's own first-payment holds still apply). Fourthwall is the outlier: a $25 minimum, paid once a month for the previous month's earnings, and some new shops sit in a verification hold before their first payout — a hold that also blocks search engines from indexing the shop. And the loudest complaint pattern in this tier is not fees at all: it is Payhip stores closed without warning (its public replies usually point to copyright or resold PLR content), and Sellfy sellers discovering the sales cap only when they cross it. The tool you pick is a landlord. In the second tier, the leases are shorter — read them anyway.
+  </p>
+
+  <h2 id="what-each-tool-is-for">What Each Tool Is Actually For</h2>
+  <div class="data-table-wrapper" role="region" aria-label="What Each Tool Is Actually For" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Job</th>
+          <th scope="col">Best fit here</th>
+          <th scope="col">Why</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sell a first download this week, free, with the tax admin handled</td>
+          <td><a href={payhipUrl} target="_blank" rel="noopener noreferrer"><strong>Payhip</strong></a></td>
+          <td>$0 plan with every feature unlocked, EU/UK VAT + US/CA sales tax handled, instant payouts to your own Stripe/PayPal</td>
+        </tr>
+        <tr>
+          <td>Sell downloads <em>and</em> merch with tax and refunds fully off your plate</td>
+          <td><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer"><strong>Fourthwall</strong></a></td>
+          <td>True merchant of record; print-on-demand merch with no percentage fee alongside digital; branded store included free</td>
+        </tr>
+        <tr>
+          <td>Run a real storefront with email marketing built in</td>
+          <td><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Sellfy</strong></a></td>
+          <td>Email credits on every plan, upsells and your own affiliate program on Business+, custom domain — for $22–$29/mo and a sales cap</td>
+        </tr>
+        <tr>
+          <td>One link for tips, memberships and a small shop</td>
+          <td><a href={kofiUrl} target="_blank" rel="noopener noreferrer"><strong>Ko-fi</strong></a></td>
+          <td>The link-in-bio page is the product; shop rides along at 5%, payouts are instant and minimum-free</td>
+        </tr>
+        <tr>
+          <td>Selling inside an all-in-one that also does email and funnels</td>
+          <td><a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Systeme.io</strong></a></td>
+          <td>All-in-one; covered in our <a href="/blog/systeme-io-review">Systeme.io review</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="comparison-table">The Comparison Table (verified 2026-12-10)</h2>
+  <div class="data-table-wrapper" role="region" aria-label="The Comparison Table" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col"></th>
+          <th scope="col"><a href={payhipUrl} target="_blank" rel="noopener noreferrer" class="th-link">Payhip</a></th>
+          <th scope="col"><a href={kofiUrl} target="_blank" rel="noopener noreferrer" class="th-link">Ko-fi</a></th>
+          <th scope="col"><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer" class="th-link">Fourthwall</a></th>
+          <th scope="col"><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow" class="th-link">Sellfy</a></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Monthly cost</strong></td>
+          <td>Free $0 (5% fee); Plus $29 (2%); Pro $99 (0%) — plans differ ONLY in the fee</td>
+          <td>$0 modes at 5%; Gold $12/mo (0%) — monthly billing only for new users</td>
+          <td>Free $0; Pro $19/mo ($180/yr) — optional; digital fee 5% on Free, 0% on Pro</td>
+          <td>Starter $29 ($22/yr-billed); Business $79 ($59); Premium $159 ($119) — NO free plan</td>
+        </tr>
+        <tr>
+          <td><strong>Free plan / trial</strong></td>
+          <td>Free forever, all features, unlimited products and revenue</td>
+          <td>Two $0 modes: Free (600 shop items / 25 GB) and Standard, the default for new creators (1,500 items / 200 GB) — shop fee is 5% on both</td>
+          <td>Free plan; 50 product listings, 5 GB digital storage</td>
+          <td>14-day trial — with checkout in test mode, so no real sale is possible until you pay; 30-day money-back guarantee</td>
+        </tr>
+        <tr>
+          <td><strong>What a $25 sale pays you</strong></td>
+          <td>$22.73 on Free (5% + Stripe); $23.97 on Pro before rent</td>
+          <td>$22.73 on the $0 modes (5% + Stripe); $23.97 on Gold before rent</td>
+          <td>$22.73 on Free (5% + processing); $23.97 on Pro before rent</td>
+          <td>$23.97 on every plan (0% fee) — before the month's rent</td>
+        </tr>
+        <tr>
+          <td><strong>Payment processing</strong></td>
+          <td>Your own Stripe/PayPal (13 gateways supported); Stripe 2.9% + 30¢, borne by you on every plan</td>
+          <td>Your own Stripe/PayPal; Ko-fi quotes ~3% + 30¢ as typical, borne by you</td>
+          <td>Fourthwall's Stripe/PayPal; 2.9% + 30¢ domestic card, deducted from your earnings</td>
+          <td>Your own Stripe/PayPal; 2.9% + 30¢, borne by you</td>
+        </tr>
+        <tr>
+          <td><strong>Tax &amp; VAT — who files?</strong></td>
+          <td>Payhip, for digital EU/UK VAT (as your reseller) and, since Jul 2026, US sales tax + Canadian GST/HST/PST. Other regions: you</td>
+          <td>You. Ko-fi states plainly: you are the merchant of record; it collects and remits nothing</td>
+          <td>Fourthwall. It is the merchant of record: calculates, collects and remits sales tax/VAT, handles refunds and returns</td>
+          <td>You. Sellfy states plainly: you are the merchant of record. It calculates EU VAT and exports VAT reports; you register, file and remit</td>
+        </tr>
+        <tr>
+          <td><strong>Payouts</strong></td>
+          <td>Instant into your own processor account; no Payhip threshold or schedule</td>
+          <td>Direct and instant; no minimum; Ko-fi never holds your money</td>
+          <td><strong>Monthly only</strong>, previous month's earnings, <strong>$25 minimum</strong>; some new shops held for verification before the first payout</td>
+          <td>Instant via your own Stripe/PayPal; no Sellfy threshold</td>
+        </tr>
+        <tr>
+          <td><strong>Email for sellers</strong></td>
+          <td>Built-in email updates for customers + integrations with 10 list providers; no stated send limits</td>
+          <td>Posts are emailed to followers — but NO bulk email tool; export the supporter CSV and send elsewhere</td>
+          <td>Collects emails and syncs them to Klaviyo/Mailchimp/beehiiv/Kit/Laylo — sends no newsletters itself</td>
+          <td>Built-in email marketing on every plan: 2,000 credits/mo on Starter (10,000 / 50,000 above)</td>
+        </tr>
+        <tr>
+          <td><strong>Your own affiliate program</strong></td>
+          <td>Yes, free on all plans — you set the %; Payhip tracks, but YOU pay your affiliates yourself</td>
+          <td>None found</td>
+          <td>None built in (unique promo codes per partner is the workaround ⚠️)</td>
+          <td>Yes — Business and Premium only; you pay affiliates via PayPal</td>
+        </tr>
+        <tr>
+          <td><strong>The catch</strong></td>
+          <td>Not a full merchant of record: money runs through your own processor, Quebec's QST and other regions stay yours, hosted course video is a $5/mo add-on, and the closure complaints are the loudest in this tier</td>
+          <td>The shop is one tab on a tip page: no tax help, no bulk email, no custom domain, no discovery — you bring every buyer yourself</td>
+          <td>Digital is a side door: courses are files in a ZIP, 1 GB per listing, no built-in email sending, and the monthly payout gate is the slowest money here</td>
+          <td>Rent before your first sale, a trial that cannot take a payment, all tax on you, and a $10,000/yr sales cap on Starter (2% overage if you blow past it without upgrading)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 id="pricing-tool-by-tool">Pricing, Tool by Tool — With the Real Limits</h2>
+
+  <h3><a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a> — every feature free, the fee is the plan</h3>
+  <p>
+    Payhip's pricing is the simplest in this comparison, and the most beginner-shaped: three plans that differ in exactly one number. <strong>Free Forever is $0/month with a 5% transaction fee</strong> — and, unusually, <em>all</em> features, unlimited products and unlimited revenue. <strong>Plus ($29/mo)</strong> cuts the fee to 2%; <strong>Pro ($99/mo)</strong> removes it. There is no feature staircase to climb and nothing to unlock. Products can be downloads, courses, coaching, memberships or physical goods; files can be up to 5 GB each; the store builder and a custom domain are included on the free plan. Payments run through your own account at one of 13 processors (Stripe and PayPal everywhere), and the money is credited the moment a sale completes — Payhip runs no payout schedule and holds no balance.
+  </p>
+  <p>
+    Fine print worth knowing: the 5% is Payhip's fee only — <strong>your processor's fee comes off as well, on every plan including Pro</strong> (Stripe's standard 2.9% + 30¢ is the published example), which is the single most common fee surprise in Payhip's reviews. The tax handling is genuinely strong but precisely bounded: Payhip acts as your reseller for digital EU/UK VAT (it detects the buyer's country, applies the rate, reports and remits quarterly) and since <strong>July 1, 2026</strong> it also handles US sales tax as a marketplace facilitator and Canadian GST/HST/PST as a platform operator — at no extra charge. It does <em>not</em> call itself a full merchant of record: Quebec's QST stays with Quebec-registered sellers, a state where you have a physical presence may still want a (zero-dollar) return, and every other region's tax is yours to set, collect and remit. Hosted video for courses and memberships is the one paid extra found anywhere in the "all features" promise: $5/month per 16 hours of video storage, unless you embed YouTube or Vimeo instead. And the complaint pattern to weigh before you build: aggregations of Payhip's 1-star reviews are dominated by stores closed or locked, often without warning, with Payhip's public replies usually citing copyright or resold PLR content. Sell original work and the risk is low; sell anything borderline and this is the platform where it bites.
+  </p>
+
+  <h3><a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a> — the tip jar that grew a shop</h3>
+  <p>
+    Ko-fi began as a way to let supporters buy you a coffee, and the shop is best understood as an extra tab on that page. The pricing now comes in two $0 flavours and one paid one. <strong>Standard — the default for new creators — charges 5% on everything</strong>, tips included. The opt-out <strong>Free mode keeps one-off tips at 0%</strong> but shop sales are 5% there too, and Free gets the smaller shop (600 items, 25 GB storage, vs Standard's 1,500 items and 200 GB). <strong>Gold ($12/mo, monthly billing only for new subscribers)</strong> removes the 5% entirely. Payments run through your own Stripe or PayPal and land instantly — no minimum, no schedule, Ko-fi never touches the money. As a link-in-bio it is genuinely good: one page for tips, membership tiers, commissions and the shop, with tidy discount codes and posts that are emailed to your followers.
+  </p>
+  <p>
+    Fine print worth knowing: Ko-fi is the most explicit of the four about tax, and what it says is: <strong>you are the merchant of record.</strong> It does not collect or remit sales tax or VAT anywhere; it offers a settings box where you can add a tax rate per location, collects that amount at checkout, pays it to <em>you</em> with the sale, and leaves the registering, reporting and remitting to you. For a beginner whose third sale is to Germany, that is the whole ballgame. The marketing kit is equally thin: there is no bulk email feature at all (Ko-fi suggests downloading your supporters' email addresses as a CSV and mailing them from somewhere else), no custom domain — your shop lives at ko-fi.com/yourname — and no way to run your own affiliate program. Gold has a trap of its own: memberships started through Stripe <em>before</em> you switched to Gold keep paying the 5% platform fee, because Ko-fi cannot retroactively change them. And note that most of the web still quotes Gold at $6–$8 with annual billing; for new users it is $12, monthly only — older subscribers keep their old price, which is why the reviews disagree.
+  </p>
+
+  <h3><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a> — the merch shop with a digital side door, and the only real tax shield</h3>
+  <p>
+    Fourthwall is a creator storefront built for print-on-demand merch — hoodies and mugs fulfilled for you — that also sells digital products, and its model is unlike anyone else's here. <strong>The Free plan costs $0/month.</strong> On merch, there is no percentage fee at all: each catalog product has a flat base cost and you keep everything above it. On digital products, Free takes <strong>5%</strong>; the optional <strong>Pro plan ($19/mo, or $180/yr)</strong> takes 0% and raises the caps (500 listings vs 50; 100 GB digital storage vs 5 GB). It is also the only tool in this comparison that is a <strong>true merchant of record</strong>: Fourthwall is legally the seller of everything in your shop, so it calculates, collects and remits sales tax and VAT, and handles returns, refunds and faulty-product claims. For a beginner, that is the entire tax section of this article deleted.
+  </p>
+  <p>
+    Fine print worth knowing: the digital side is visibly the side door. A "course" on Fourthwall is downloadable files, a ZIP, video files, or a PDF containing an access link — there is no course player or LMS. Each listing can hold <strong>1 GB of files in total</strong> (25 MB for free products), downloads are capped at 25 per copy purchased, and digital-only sellers cannot use the shop credit Pro hands out, because it only spends on physical products. The 5% Free fee is charged on the <strong>list price before discounts</strong>, so discounting comes out of your side only. Email is collect-and-sync: Fourthwall gathers addresses and pushes them to Klaviyo, Mailchimp, beehiiv, Kit or Laylo, but sends no newsletters itself; there is no link-in-bio product beyond a Linktree integration; and there is no built-in way to run your own affiliate program. The real cost, though, is the money's speed. Payouts are <strong>monthly, for the previous month's earnings, with a $25 minimum</strong>, can take a week or more to land after month-end, and some new shops are placed in a site-verification hold before their first payout — during which search engines are blocked from indexing the shop at all. Fourthwall's own referral pages, incidentally, still advertise a 3% digital fee and "no monthly fees" — both stale since the August 2025 restructure that raised new Free shops to 5% and launched Pro; the help centre's current figures are the ones in this article.
+  </p>
+
+  <h3><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a> — the real storefront, rented by the month, capped by the year</h3>
+  <p>
+    Sellfy is the most conventionally "serious" store here: a proper storefront with a custom domain, embeddable buy buttons, built-in print-on-demand (120+ products, no Printful account needed), <strong>email marketing included on every plan</strong> (2,000 sends a month on Starter, 10,000 on Business, 50,000 on Premium), upsells and cart-abandonment on the higher plans, and a seller-run affiliate program on Business and Premium. The pricing is a flat subscription with a genuinely <strong>0% transaction fee</strong>: <strong>Starter $29/mo ($22 billed yearly), Business $79 ($59), Premium $159 ($119)</strong>. Payments run through your own Stripe or PayPal and arrive instantly; Sellfy never holds your money.
+  </p>
+  <p>
+    Fine print worth knowing: there is <strong>no free plan</strong> (it was discontinued in November 2022), and the 14-day free trial runs the checkout in test mode — you cannot make a real first sale until you have paid, which makes the trial a look-around, not a launch. Every plan carries an <strong>annual sales cap</strong>: $10,000 on Starter, $50,000 on Business, $200,000 on Premium. Cross it and you are expected to upgrade; if you don't, Sellfy may charge a <strong>2% overage fee</strong> on the revenue above the cap — and its own pages disagree about whether the cap counts a rolling 12 months or your billing year. Tax is the other bill: Sellfy states in so many words that <strong>you are the merchant of record</strong>. It will calculate EU VAT automatically and export your VAT MOSS and UK VAT reports, and it will let you block EU/UK buyers entirely — but registering, filing and remitting are yours. Most comparison sites still quote Sellfy at $19/$39/$99 a month; Sellfy's own pages now call those "old prices," and the current ones are above. Sellfy is a good store. It is simply the only tool here that charges you rent while you find out whether anyone wants your ebook.
+  </p>
+
+  <h3>The all-in-one alternative: <a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow">Systeme.io</a></h3>
+  <p>
+    If your "digital product" is really the front door to courses, coaching and an email list — a small business, not a file for sale — none of the four above is shaped for it: they sell <em>files and merch</em>, and the audience machinery lives elsewhere. Systeme.io's free plan covers selling through its funnels and payments alongside email for up to 2,000 contacts and one online course, with <strong>0% platform transaction fees</strong> — card processing still applies, as it does everywhere, and since it is not a merchant of record in the way Fourthwall is, check its tax tooling against your regions before you rely on it. Full breakdown in our <a href="/blog/systeme-io-review">Systeme.io review</a>; and if you want the famous names first, our <a href="/blog/best-platforms-to-sell-digital-products">comparison of Gumroad, Stan Store, Podia and Lemon Squeezy</a> is the companion piece to this one.
+  </p>
+
+  <h2 id="what-a-year-costs">What a Year Actually Costs (selling $500 a month of downloads)</h2>
+  <p>
+    The only honest way to compare a percentage fee with a monthly rent: run one scenario through all four — the same scenario as our famous-four comparison, so the two articles line up. Assumptions: $500/month of sales ($6,000/year) across 240 sales of $25, buyers paying by card through Stripe at the standard 2.9% + 30¢ ($246/year, borne by the seller on all four tools), paid plans billed annually where an annual price exists. Tax collected on a sale is not counted as a cost — it was never your money — but <em>who has to file it</em> is in the table above.
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="What a Year Actually Costs" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Tool &amp; plan</th>
+          <th scope="col">Rent / yr</th>
+          <th scope="col">Platform fee / yr</th>
+          <th scope="col">Processing / yr</th>
+          <th scope="col">Total cost / yr</th>
+          <th scope="col">You keep</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a> Gold</td>
+          <td>$144</td>
+          <td>$0</td>
+          <td>$246</td>
+          <td><strong>$390</strong></td>
+          <td>$5,610</td>
+        </tr>
+        <tr>
+          <td><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a> Pro (annual)</td>
+          <td>$180</td>
+          <td>$0</td>
+          <td>$246</td>
+          <td><strong>$426</strong></td>
+          <td>$5,574</td>
+        </tr>
+        <tr>
+          <td><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a> Starter (annual)</td>
+          <td>$264</td>
+          <td>$0</td>
+          <td>$246</td>
+          <td><strong>$510</strong></td>
+          <td>$5,490</td>
+        </tr>
+        <tr>
+          <td><a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a> Free Forever</td>
+          <td>$0</td>
+          <td>$300 (5%)</td>
+          <td>$246</td>
+          <td><strong>$546</strong></td>
+          <td>$5,454</td>
+        </tr>
+        <tr>
+          <td><a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a> Free / Standard</td>
+          <td>$0</td>
+          <td>$300 (5%)</td>
+          <td>$246</td>
+          <td><strong>$546</strong></td>
+          <td>$5,454</td>
+        </tr>
+        <tr>
+          <td><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a> Free</td>
+          <td>$0</td>
+          <td>$300 (5%)</td>
+          <td>$246</td>
+          <td><strong>$546</strong></td>
+          <td>$5,454</td>
+        </tr>
+        <tr>
+          <td><a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a> Plus</td>
+          <td>$348</td>
+          <td>$120 (2%)</td>
+          <td>$246</td>
+          <td><strong>$714</strong></td>
+          <td>$5,286</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Read the table the way a beginner should. First, the headline: <strong>every route here is cheaper than the famous four at the same volume</strong> — Gumroad, the winner of that comparison, cost ≈$966 a year in this scenario. Second, the three free plans tie at $546 because they are the same deal wearing different clothes: 5% plus your processor. What separates them is everything the table can't price — Payhip's tax handling, Fourthwall's tax <em>shield</em> but monthly payouts, Ko-fi's missing everything else. Third, the paid rows are mostly traps at this volume: Ko-fi Gold ($390) and Fourthwall Pro ($426) do pay for themselves in removed fees, but Gold buys nothing except the fee removal, and Pro's perks are merch-flavoured. Payhip Plus is the clearest trap — at $6,000 a year it costs $168 <em>more</em> than Free, and only starts winning above roughly <strong>$11,600 a year</strong> in sales. Sellfy's $510 looks mid-pack until you remember it is the only row that charges you in the months when you sell nothing.
+  </p>
+
+  <h2 id="pros-and-cons">Pros &amp; Cons</h2>
+
+  <h3><a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a></h3>
+  <section class="pros-cons-section" aria-label="Payhip Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Free forever with every feature unlocked — no plan staircase, unlimited products and revenue.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Tax admin mostly handled: EU/UK digital VAT as your reseller; US sales tax and Canadian GST/HST/PST since July 2026.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Instant payouts into your own Stripe/PayPal across 13 processors; no threshold, no payout day.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>A real seller toolkit on the free plan: custom domain, coupons, license keys, and your own affiliate program.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>The 5% is not the whole take: your processor's ~2.9% + 30¢ stacks on top, on every plan.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Not a full merchant of record — Quebec QST, presence-state filings and all other regions remain yours.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Review aggregations are dominated by sudden store closures, usually tied to copyright/PLR enforcement.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Hosted course video is a paid add-on ($5/mo per 16 hours) inside an "all features" promise.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a></h3>
+  <section class="pros-cons-section" aria-label="Ko-fi Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>The best link-in-bio page here: tips, memberships, commissions and a shop behind one link.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Instant, minimum-free payouts — Ko-fi never holds your money.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Gold's maths is honest: $12/mo removes the 5% entirely, and it pays off from ~$240/mo of sales.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Generous shop allowances on the default Standard mode (1,500 items, 200 GB), with proper discount codes.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>You are the merchant of record: all sales tax and VAT registration, calculation and remittance is yours.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>No bulk email, no custom domain, no seller affiliate program — the marketing kit is a CSV export.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>No discovery or marketplace: every buyer arrives through your own link.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>New creators start on Standard (5% on tips too) unless they find the opt-out; Gold can't remove the fee from pre-existing Stripe memberships.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a></h3>
+  <section class="pros-cons-section" aria-label="Fourthwall Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>The only true merchant of record: sales tax, VAT, refunds and returns are Fourthwall's problem.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>$0 to start, and merch carries no percentage fee at all — one store for downloads and print-on-demand.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>A proper branded storefront with a custom domain, included on the free plan.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Pro's maths works at this volume ($426/yr) if the merch-side perks matter to you.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Monthly payouts behind a $25 minimum — the slowest money in this comparison, with a possible verification hold (and search-indexing block) before the first one.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Digital is file delivery only: no course player, 1 GB per listing, 25 downloads per copy, fixed.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>The 5% Free fee is charged on the pre-discount list price.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>No built-in email sending and no seller affiliate program; its own referral pages still quote the old 3% fee.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h3><a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a></h3>
+  <section class="pros-cons-section" aria-label="Sellfy Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h4>Pros</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>A complete storefront: custom domain, embeddable widgets, built-in print-on-demand.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Email marketing included on every plan — no other tool here sends your campaigns for you.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>0% transaction fee is real, and payouts are instant through your own Stripe/PayPal.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span>Upsells, cart abandonment and your own affiliate program on Business and Premium.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h4>Cons (from real user feedback)</h4>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Rent from day one and no free plan; the 14-day trial's checkout is in test mode, so it cannot produce a first sale.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Annual sales caps ($10k/$50k/$200k) with a 2% overage — a success tax waiting at exactly the wrong moment.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>You are the merchant of record: Sellfy calculates EU VAT but the registering, filing and remitting is yours.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span>Prices have risen well past the $19/$39 figures most reviews still quote.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h2 id="who-should-use-each">Who Should (and Shouldn't) Use Each</h2>
+  <p>
+    <strong>Choose <a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a> if</strong> you are selling your first ebook, template pack or download this month, want to pay nothing until you earn, and want the EU/UK/US tax admin handled by the platform. <strong>Skip Payhip if</strong> your catalogue is other people's content, PLR, or anything near a copyright line — its enforcement is the harshest in this tier — or if you need a true merchant of record for regions Payhip doesn't cover.
+  </p>
+  <p>
+    <strong>Choose <a href={fourthwallUrl} target="_blank" rel="noopener noreferrer">Fourthwall</a> if</strong> downloads are one stream next to merch and memberships, and you want tax, refunds and chargebacks to be legally someone else's problem. <strong>Skip Fourthwall if</strong> you need your money weekly, your files are large, or your "course" needs an actual course player — and read any Fourthwall page quoting a 3% digital fee as out of date.
+  </p>
+  <p>
+    <strong>Choose <a href={sellfyAffiliateUrl} target="_blank" rel="sponsored nofollow">Sellfy</a> if</strong> you already have an audience, expect to pass a few hundred dollars a month quickly, and want email marketing and a real storefront in one subscription. <strong>Skip Sellfy if</strong> you are testing whether anyone will buy at all — the rent runs during the test, the trial can't take a payment, and the tax filings are yours from the first EU sale.
+  </p>
+  <p>
+    <strong>Choose <a href={kofiUrl} target="_blank" rel="noopener noreferrer">Ko-fi</a> if</strong> your income is really tips, memberships and commissions, and the shop is a sideline your existing followers will visit. <strong>Skip Ko-fi if</strong> the shop <em>is</em> the business: no tax help, no email campaigns, no custom domain and no discovery is a lot of "no" for the same 5% Payhip charges.
+  </p>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3>Is there a genuinely free way to sell my first download?</h3>
+      <p>
+        Yes — three of them. Payhip, Ko-fi and Fourthwall all let you list and sell at $0/month, taking 5% plus processing when you sell. The differences are in the paperwork and the payout: Payhip handles most of the tax and pays instantly; Ko-fi pays instantly and handles none of the tax; Fourthwall handles all of the tax and pays monthly. Sellfy is the only one of the four with no free route in.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Who files my VAT if a customer in the EU buys my ebook?</h3>
+      <p>
+        On Fourthwall: Fourthwall — it is the merchant of record. On Payhip: Payhip, acting as your reseller for digital EU/UK VAT (and it now does the equivalent for US sales tax and Canadian GST/HST/PST). On Ko-fi and Sellfy: you. Sellfy calculates the VAT and exports the reports; Ko-fi lets you set a rate and hands you the money to remit. Both say so on their own help pages, in almost those words.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>When do I actually get paid?</h3>
+      <p>
+        On Payhip, Ko-fi and Sellfy, the money lands in your own Stripe or PayPal at the moment of sale — your processor's own first-payment hold (a few days, typically) is the only delay, and none of the three platforms sets a minimum. On Fourthwall, earnings are paid once a month for the previous month, only above $25, and a first payout can wait on a site-verification review.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Can I run an affiliate program for my own products?</h3>
+      <p>
+        On Payhip, yes, free on every plan — you set each affiliate's percentage, Payhip tracks the sales (30-day cookie), and you pay your affiliates yourself from its monthly report. On Sellfy, yes, on Business and Premium. On Ko-fi and Fourthwall, there is no built-in system; Fourthwall sellers use one promo code per partner and settle up by hand.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Why do other articles quote completely different prices and fees for these tools?</h3>
+      <p>
+        Because this tier restructured itself in about eighteen months. Fourthwall raised its Free digital fee from 3% to 5% and launched Pro in August 2025 — its own referral pages still show 3%. Ko-fi moved Gold from $6–$8 to $12 a month, dropped annual billing for new users, and made the 5%-on-everything Standard mode the default for new creators. Sellfy's prices rose from the widely-quoted $19/$39 to $29/$79, and its free plan has been gone since 2022. Payhip expanded its tax handling to the US and Canada in July 2026, which older reviews don't know about. Check the date on the review before the numbers in it — including this one.
+      </p>
+    </div>
+  </div>
+
+  <h2 id="bottom-line">Bottom Line</h2>
+  <p>
+    The famous four sell you reach and polish at 10%-style fees. The second tier sells you the same checkout for 5% and a shorter lease — and at beginner volumes, every tool here beats every tool in that comparison on cost. The real choice is not the fee, it is the paperwork. Payhip is the best default: free, complete, instant, and it quietly does most of your tax admin. Fourthwall is the best shield: the only one that takes tax and refunds entirely off your desk, paid for with monthly payouts and a merch-first design. Sellfy is the best <em>store</em>, rented monthly and capped yearly. Ko-fi is the best <em>page</em>, and the weakest store. Start on the free plan whose paperwork you can live with, sell the first $500, and let outgrowing your first platform be the good problem it is supposed to be.
+  </p>
+  <p>
+    <a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Try Systeme.io free &rarr;</strong></a> — the free all-in-one alternative covered above, if your digital product is really the front door to courses, coaching and an email list rather than a file for sale.
+  </p>
+</ArticleLayout>
+
+<style>
+  .verdict-container {
+    margin: 1.5rem 0 2.25rem;
+  }
+
+  .best-for-box {
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-primary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
+
+  .verdict-ribbon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .ribbon-badge {
+    background-color: var(--accent-primary);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+  }
+
+  .rating-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+
+  .verdict-box-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 1.15rem;
+  }
+
+  .verdict-ranking-list {
+    list-style: none;
+    padding: 0.9rem 1.1rem;
+    margin: 0;
+    background-color: var(--bg-primary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+
+  .verdict-ranking-list li {
+    margin: 0;
+    font-size: 0.96rem;
+    color: var(--text-primary);
+    line-height: 1.45;
+  }
+
+  .verdict-cta-after {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .verdict-cta-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.98rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .th-link {
+    color: #FFFFFF;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .th-link:hover {
+    color: #A7F3D0;
+  }
+
+  .pros-cons-section {
+    margin: 1rem 0 2rem;
+  }
+
+  .pros-cons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .pc-box {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .pros-box {
+    border-top: 4px solid var(--accent-emerald);
+  }
+
+  .cons-box {
+    border-top: 4px solid var(--accent-red);
+  }
+
+  .pc-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .pc-header h4 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .pc-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .pros-icon {
+    background-color: #D1FAE5;
+    color: #065F46;
+  }
+
+  .cons-icon {
+    background-color: #FEE2E2;
+    color: #991B1B;
+  }
+
+  .pc-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .pc-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+
+  .pc-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  .pc-bullet {
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    flex-shrink: 0;
+  }
+
+  .pro-bullet {
+    color: var(--accent-emerald);
+  }
+
+  .con-bullet {
+    color: var(--accent-red);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1.25rem 0 2rem;
+  }
+
+  .faq-item {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.08rem;
+    color: var(--text-primary);
+  }
+
+  .faq-item p {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  @media (max-width: 680px) {
+    .pros-cons-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -75,11 +75,24 @@ export const categories: Category[] = [
     slug: 'digital-products',
     description: 'Frictionless checkouts, digital download storefronts, and licensing tools for selling templates, guides, and software.',
     toolExamples: 'Gumroad, Lemon Squeezy, Stan Store, Payhip',
-    articleCount: 1,
+    articleCount: 2,
   },
 ];
 
 export const articles: ArticleMeta[] = [
+  {
+    slug: 'payhip-vs-kofi-vs-fourthwall-vs-sellfy',
+    title: 'Selling Digital Products Beyond Gumroad (2026): Payhip vs Ko-fi vs Fourthwall vs Sellfy, Honestly Compared',
+    excerpt: 'Beyond the famous four there is a second shelf of digital product platforms — less written about, and at beginner volumes cheaper than every tool in the big comparison.',
+    category: 'Digital Products',
+    categorySlug: 'digital-products',
+    author: 'Productivity Software Reviews Editorial Team',
+    publishedDate: '2026-12-10',
+    updatedDate: '2026-12-10',
+    updatedDateFormatted: 'Dec 10, 2026',
+    readTime: '12 min read',
+    featured: true,
+  },
   {
     slug: 'best-time-tracking-invoicing-tools-freelancers',
     title: 'Best Time Tracking & Invoicing Tools for Freelancers (2026): Bonsai vs Harvest vs Toggl vs eBillity, Honestly Compared',
