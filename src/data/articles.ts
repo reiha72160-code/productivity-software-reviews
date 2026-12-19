@@ -75,11 +75,24 @@ export const categories: Category[] = [
     slug: 'digital-products',
     description: 'Frictionless checkouts, digital download storefronts, and licensing tools for selling templates, guides, and software.',
     toolExamples: 'Gumroad, Lemon Squeezy, Stan Store, Payhip',
-    articleCount: 2,
+    articleCount: 3,
   },
 ];
 
 export const articles: ArticleMeta[] = [
+  {
+    slug: 'payhip-review',
+    title: 'Sell Digital Products for Free: What Payhip Actually Takes From a $25 Sale (Payhip Review 2026)',
+    excerpt: 'Payhip is the store we would hand a beginner who wants to sell a first ebook, template pack or download this week. Here is what Payhip actually takes from a $25 sale, how its tax handling works, and the catches to know before you open a shop.',
+    category: 'Digital Products',
+    categorySlug: 'digital-products',
+    author: 'Productivity Software Reviews Editorial Team',
+    publishedDate: '2026-12-19',
+    updatedDate: '2026-12-19',
+    updatedDateFormatted: 'Dec 19, 2026',
+    readTime: '8 min read',
+    featured: true,
+  },
   {
     slug: 'payhip-vs-kofi-vs-fourthwall-vs-sellfy',
     title: 'Selling Digital Products Beyond Gumroad (2026): Payhip vs Ko-fi vs Fourthwall vs Sellfy, Honestly Compared',

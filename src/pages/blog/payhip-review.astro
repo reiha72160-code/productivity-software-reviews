@@ -1,0 +1,617 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+
+const cta_link = 'https://payhip.com';
+const cta_label = 'Try Payhip free';
+
+const payhipUrl = 'https://payhip.com';
+const systemeAffiliateUrl = 'https://systeme.io/?sa=sa02859084270bd353464c30d767d5af7f06091e23';
+
+const toc = [
+  { id: 'quick-verdict', label: 'Quick Verdict' },
+  { id: 'the-25-question', label: 'The $25 Question: Where Does the Money Actually Go?' },
+  { id: 'pricing', label: 'Pricing: One Number Changes, Nothing Else' },
+  { id: 'the-tax-part', label: 'The Tax Part Nobody Else Does at $0' },
+  { id: 'payouts', label: 'Payouts: Your Money, Immediately' },
+  { id: 'pros-and-cons', label: 'Pros & Cons' },
+  { id: 'who-should-use', label: "Who Should (and Shouldn't) Use Payhip" },
+  { id: 'faq', label: 'FAQ' },
+  { id: 'all-in-one-alternative', label: 'The All-in-One Alternative' },
+  { id: 'bottom-line', label: 'Bottom Line' },
+];
+---
+
+<ArticleLayout
+  title="Sell Digital Products for Free: What Payhip Actually Takes From a $25 Sale (Payhip Review 2026)"
+  description="Payhip is the store we would hand a beginner who wants to sell a first ebook, template pack or download this week. Here is what Payhip actually takes from a $25 sale, how its tax handling works, and the catches to know before you open a shop."
+  category="Digital Products"
+  categorySlug="digital-products"
+  author="Productivity Software Reviews Editorial Team"
+  publishedDate="2026-12-19"
+  updatedDate="2026-12-19"
+  updatedDateFormatted="Dec 19, 2026"
+  readTime="8 min read"
+  toc={toc}
+  cta_link={cta_link}
+  cta_label={cta_label}
+  hideDefaultDisclosure={true}
+>
+  <div class="affiliate-notice" role="note">
+    <strong>Transparency Note:</strong> This review is based on hands-on time with Payhip's free plan, a full audit of its official pricing and documentation, and aggregated feedback from public user reviews and creator communities. If you sign up through links on this page, we may earn a commission at no extra cost to you. See our <a href="/affiliate-disclosure">Affiliate Disclosure</a>.
+  </div>
+
+  <div class="verdict-container">
+    <aside class="best-for-box" aria-label="Editorial Verdict for Payhip">
+      <div class="verdict-ribbon">
+        <span class="ribbon-badge">Quick Verdict</span>
+        <span class="rating-pill" aria-label="Editorial Score 4.3 out of 5">
+          <span class="star" aria-hidden="true">&#9733;</span>
+          <span>Editorial Score: <strong>4.3/5</strong></span>
+        </span>
+      </div>
+
+      <div class="verdict-header">
+        <div>
+          <h3 class="tool-title"><a href={payhipUrl} target="_blank" rel="noopener noreferrer">Payhip</a></h3>
+        </div>
+      </div>
+
+      <div class="verdict-specs">
+        <div class="spec-item highlight">
+          <span class="spec-label">BEST FOR</span>
+          <span class="spec-value">First-time sellers of ebooks, templates and printables who want to start free and get paid instantly</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">SKIP IF</span>
+          <span class="spec-value">You resell PLR or other people's files, or need a true merchant of record beyond Payhip's covered regions</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-label">STARTING PRICE</span>
+          <span class="spec-value">$0 (5% fee only when you sell)</span>
+        </div>
+      </div>
+    </aside>
+
+    {cta_link && (
+      <div class="verdict-cta-after">
+        <a
+          href={cta_link}
+          class="btn btn-primary verdict-cta-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          {cta_label} &rarr;
+        </a>
+      </div>
+    )}
+  </div>
+
+  <h2 id="quick-verdict">Quick Verdict</h2>
+
+  <p><strong>Editorial score: 4.3 / 5.</strong></p>
+
+  <p>
+    Payhip is the store we would hand a beginner who wants to sell a first ebook, template pack or download this week. It costs $0 until you earn, every feature is unlocked on the free plan, your money lands in your own Stripe or PayPal the moment a sale completes, and — the part almost nobody else does at $0 — Payhip quietly handles most of the sales-tax admin that ambushes first-time sellers: EU/UK VAT, and since July 2026 US sales tax and Canadian GST/HST/PST as well.
+  </p>
+  <p>
+    Two catches, stated up front. First, the headline 5% is not the whole take: your payment processor's fee (Stripe's standard 2.9% + 30¢) stacks on top, on every plan including the $99 one. Second, Payhip's review pages carry the loudest sudden-store-closure complaints in this tier — usually tied to copyright or resold PLR content. Sell your own original work and both catches are manageable. Sell other people's files and this is the wrong landlord.
+  </p>
+  <p>
+    <strong>Best for:</strong> a first-time seller of ebooks, templates, printables or downloads who wants to start free, get paid instantly, and not become their own tax department.<br />
+    <strong>Not for:</strong> PLR resellers or anyone whose catalogue sits near a copyright line; sellers who need a true merchant of record for regions Payhip doesn't cover; and anyone whose "digital product" is really a course business with email funnels — that is a different shape of tool (see the Systeme.io note at the end).
+  </p>
+
+  <h2 id="the-25-question">The $25 Question: Where Does the Money Actually Go?</h2>
+  <p>
+    Sell a $25 download on Payhip's free plan and <strong>$22.73 arrives</strong>. The missing $2.27 is two separate meters, and seeing both is the whole review in miniature:
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="Payhip $25 sale breakdown" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Line</th>
+          <th scope="col">Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sale price</td>
+          <td>$25.00</td>
+        </tr>
+        <tr>
+          <td>Payhip's fee (5% on Free Forever)</td>
+          <td>−$1.25</td>
+        </tr>
+        <tr>
+          <td>Stripe processing (2.9% + 30¢, charged to you)</td>
+          <td>−$1.02</td>
+        </tr>
+        <tr>
+          <td><strong>You keep</strong></td>
+          <td><strong>$22.73</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Two things follow. First, there is no version of Payhip where processing is free — Payhip does not process payments itself; the money runs through <em>your</em> Stripe or PayPal account (13 processors are supported), so the processor's cut applies on Free, Plus and Pro alike. This stacking is the single most common fee surprise in Payhip's reviews, and it is entirely predictable once you know the model: Payhip rents you the storefront and the tax handling, your processor rents you the card rails.
+  </p>
+  <p>
+    Second, even with both meters running, the free plan is cheap at beginner volume. Run the same scenario we use across this site — $500 a month of sales, $6,000 a year, in 240 sales of $25 — and Payhip Free costs <strong>$546 a year</strong> ($300 platform fee + $246 processing), leaving you $5,454. Gumroad, the winner of our <a href="/blog/best-platforms-to-sell-digital-products">famous-four comparison</a>, costs about $966 in the same scenario. The $420 gap is the price of fame.
+  </p>
+
+  <h2 id="pricing">Pricing: One Number Changes, Nothing Else</h2>
+  <p>
+    Payhip's pricing is the simplest we have reviewed, because the three plans differ in exactly one number:
+  </p>
+
+  <div class="data-table-wrapper" role="region" aria-label="Payhip pricing plans" tabindex="0">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th scope="col">Plan</th>
+          <th scope="col">Monthly</th>
+          <th scope="col">Payhip's transaction fee</th>
+          <th scope="col">What else changes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Free Forever</strong></td>
+          <td>$0</td>
+          <td>5%</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td><strong>Plus</strong></td>
+          <td>$29</td>
+          <td>2%</td>
+          <td>Nothing</td>
+        </tr>
+        <tr>
+          <td><strong>Pro</strong></td>
+          <td>$99</td>
+          <td>0%</td>
+          <td>Nothing</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Every plan includes all features, unlimited products and unlimited revenue. There is no feature staircase, no sales cap, and no "upgrade to unlock your own affiliates" wall. Downloads, courses, coaching, memberships and physical products are all sellable from day one; files can be up to 5 GB each; the store builder, custom domain, coupons, license keys, PDF stamping, bundles and upsells are included on Free. You can also run your own affiliate program for your products on any plan — you set each affiliate's percentage, Payhip tracks the sales, and you pay your affiliates yourself from its monthly report.
+  </p>
+  <p>
+    The only paid extra hiding inside the "all features" promise: hosted video for courses and memberships costs <strong>$5/month per 16 hours</strong> of video storage (embedding YouTube or Vimeo is free). If your course is mostly video, price that in.
+  </p>
+
+  <h3>When do Plus and Pro pay for themselves?</h3>
+  <ul>
+    <li>
+      <strong>Plus vs Free:</strong> Plus saves 3 percentage points and costs $348 a year. Break-even: $348 ÷ 0.03 = <strong>$11,600 a year</strong> in sales. Below that, Plus is a donation — at $6,000 a year it costs $168 <em>more</em> than Free.
+    </li>
+    <li>
+      <strong>Pro vs Free:</strong> Pro saves 5 points and costs $1,188 a year. Break-even: <strong>$23,760 a year</strong>.
+    </li>
+    <li>
+      <strong>Pro vs Plus:</strong> saves 2 points for $840 more — break-even <strong>$42,000 a year</strong>.
+    </li>
+  </ul>
+  <p>
+    The beginner's rule is simple: stay on Free until your trailing twelve months of sales pass $11,600, then move to Plus, and treat Pro as a $42,000-a-year problem you will be happy to have. Note that processing fees never disappear at any tier — Pro removes Payhip's meter, not Stripe's.
+  </p>
+
+  <h2 id="the-tax-part">The Tax Part Nobody Else Does at $0</h2>
+  <p>
+    A customer in Germany buys your ebook. On most platforms, that $25 sale just created a VAT registration question wildly out of proportion to the money. Payhip is one of the few tools that answers it for you:
+  </p>
+  <ul>
+    <li>
+      <strong>EU/UK VAT:</strong> Payhip acts as your <em>reseller</em> for digital goods — it detects the buyer's country, applies the correct rate, and reports and remits quarterly. It is on by default.
+    </li>
+    <li>
+      <strong>US sales tax:</strong> since July 1, 2026, Payhip collects and pays it as a marketplace facilitator, at no cost to you. (If you have a physical presence in a collecting state, you may still owe a zero-dollar return — a form, not a bill.)
+    </li>
+    <li>
+      <strong>Canada:</strong> since the same date, GST/HST and PST are handled as a platform operator. Quebec's QST stays with Quebec-registered sellers.
+    </li>
+  </ul>
+  <p>
+    Be precise about the boundary, because Payhip is: it does <strong>not</strong> call itself a full merchant of record. The money still flows through your own processor account, and tax in regions outside the EU/UK/US/Canada list is yours to set, collect and remit. For a beginner whose buyers are mostly in those four regions — which is most beginners — the practical effect is that the tax section of selling downloads simply disappears. In our <a href="/blog/payhip-vs-kofi-vs-fourthwall-vs-sellfy">second-tier comparison</a>, only Fourthwall goes further (it is the legal seller, refunds included) — and it pays for that shield with monthly payouts and a $25 gate.
+  </p>
+
+  <h2 id="payouts">Payouts: Your Money, Immediately</h2>
+  <p>
+    Payhip runs no payout schedule and holds no balance. When a sale completes, the funds are credited to your connected Stripe or PayPal account at once; there is no Payhip minimum and no payout day to wait for. The only delays are your processor's own — Stripe typically holds a new account's first payments for a few days during approval, and PayPal runs its own first-transaction checks. That is the fastest money in this tier alongside Ko-fi and Sellfy, and it matters more than it sounds: your first $500 arrives as twenty small confirmations that the shop works, not as one monthly event.
+  </p>
+
+  <h2 id="pros-and-cons">Pros &amp; Cons</h2>
+  <section class="pros-cons-section" aria-label="Payhip Pros and Cons">
+    <div class="pros-cons-grid">
+      <div class="pc-box pros-box">
+        <div class="pc-header">
+          <span class="pc-icon pros-icon" aria-hidden="true">&#10003;</span>
+          <h3>Pros</h3>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span><strong>Free forever, with everything unlocked.</strong> No plan staircase, no sales cap, unlimited products and revenue at $0/month.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span><strong>Tax admin mostly handled.</strong> EU/UK VAT as your reseller; US sales tax and Canadian GST/HST/PST since July 2026 — at no extra charge.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span><strong>Instant payouts</strong> into your own Stripe/PayPal across 13 processors; no threshold, no schedule.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span><strong>A complete beginner toolkit on Free:</strong> custom domain, coupons, license keys, PDF stamping, bundles, upsells, and your own affiliate program.</span>
+          </li>
+          <li>
+            <span class="pc-bullet pro-bullet" aria-hidden="true">+</span>
+            <span><strong>Honest upgrade maths.</strong> The fee is the only difference between plans, so the break-even points ($11,600 / $23,760 / $42,000) are exact, not marketing.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="pc-box cons-box">
+        <div class="pc-header">
+          <span class="pc-icon cons-icon" aria-hidden="true">&#10005;</span>
+          <h3>Cons (from real user feedback)</h3>
+        </div>
+        <ul>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span><strong>The 5% is not the whole take.</strong> Your processor's ~2.9% + 30¢ stacks on top, on every plan. Budget for both meters from the first sale.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span><strong>Not a full merchant of record.</strong> Quebec QST, presence-state filings and every region outside EU/UK/US/Canada remain yours.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span><strong>Sudden closures are the loudest complaint pattern.</strong> Aggregations of Payhip's 1-star reviews are dominated by stores closed or locked, often without warning, with Payhip's public replies usually citing copyright or resold PLR content. Its prohibited-products policy reserves permanent deletion without prior notice. Original work carries low risk; borderline catalogues carry real risk.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span><strong>Hosted course video is a paid add-on</strong> ($5/month per 16 hours) inside an "all features" promise.</span>
+          </li>
+          <li>
+            <span class="pc-bullet con-bullet" aria-hidden="true">&minus;</span>
+            <span><strong>No built-in email sequences.</strong> You get customer email updates and integrations with ten list providers, but autoresponder sequences live in your email tool, not in Payhip.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <h2 id="who-should-use">Who Should (and Shouldn't) Use Payhip</h2>
+  <p>
+    <strong>Use Payhip if</strong> you are selling your first ebook, template pack, printable or download this month; you want to pay nothing until you earn; your buyers are mostly in the EU, UK, US or Canada; and everything you sell is your own work. It is also the right default if you want to <em>test</em> whether anyone will buy at all — the test costs $0 and the first sale pays out the same day.
+  </p>
+  <p>
+    <strong>Skip Payhip if</strong> your catalogue is other people's content, PLR, or anything near a copyright line — its enforcement is the harshest in this tier, and a closed store takes your product pages and sales history with it. Skip it, too, if you need a true merchant of record for regions Payhip doesn't cover (Fourthwall is the shield-shaped alternative), or if your product is really a course-and-email business rather than files for sale (see below).
+  </p>
+
+  <h2 id="faq">FAQ</h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <h3>Is Payhip really free?</h3>
+      <p>
+        Yes — Free Forever is $0/month with all features, unlimited products and unlimited revenue. Payhip takes 5% when you sell, and your payment processor takes its own fee (Stripe: 2.9% + 30¢) on top. On a $25 sale you keep $22.73. You pay nothing in months when you sell nothing.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Who pays the VAT when a customer in the EU buys my ebook?</h3>
+      <p>
+        Payhip does. It acts as your reseller for digital EU/UK VAT — detecting the buyer's country, applying the rate, and reporting and remitting quarterly. It also handles US sales tax (as a marketplace facilitator) and Canadian GST/HST/PST since July 2026. Quebec's QST and regions outside that list remain your responsibility.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>When do I actually get paid?</h3>
+      <p>
+        Immediately. The money is credited to your own Stripe or PayPal account when the sale completes — Payhip sets no minimum and runs no payout schedule. Your processor's own first-payment holds (a few days for a new Stripe account) are the only delay.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Payhip vs Gumroad — which is cheaper?</h3>
+      <p>
+        At beginner volume, Payhip, clearly. Selling $6,000 a year in $25 downloads costs about <strong>$546 on Payhip Free</strong> versus roughly <strong>$966 on Gumroad</strong> — and Payhip handles EU/UK/US/CA tax admin that Gumroad's model also covers as merchant of record, so the practical difference is the $420, the instant payout, and Gumroad's discovery marketplace, which Payhip does not have. If your buyers find you through your own link — the usual beginner case — Payhip wins the maths.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What does my first $500 look like on Payhip?</h3>
+      <p>
+        Twenty sales of $25: $500 gross, minus $25 in Payhip fees (5%) and about $20.50 in processing, leaves <strong>$454.50</strong> — paid into your account sale by sale, with no monthly rent deducted along the way. Compare that with any $29/month storefront, which would have taken $87 of the same quarter before your first sale.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Can I run an affiliate program for my own products?</h3>
+      <p>
+        Yes, free on every plan. You set each affiliate's percentage, Payhip tracks sales (30-day cookie), and you pay your affiliates yourself from its monthly report — Payhip tracks, but it does not pay them for you.
+      </p>
+    </div>
+  </div>
+
+  <h2 id="all-in-one-alternative">The All-in-One Alternative</h2>
+  <p>
+    If your "digital product" is really the front door to courses, coaching and an email list — a small business, not a file for sale — Payhip will sell the file beautifully and leave the audience machinery to other tools. Systeme.io's free plan covers selling through its funnels alongside email for up to 2,000 contacts and one online course, with 0% platform transaction fees (card processing still applies, as everywhere). Full breakdown in our <a href="/blog/systeme-io-review">Systeme.io review</a>.
+  </p>
+
+  <h2 id="bottom-line">Bottom Line</h2>
+  <p>
+    Payhip's offer is unusually legible for this market: start free, keep every feature, get paid instantly, and let the platform carry most of your tax admin — in exchange for 5% plus your processor's fee, and a strict landlord's attitude to other people's content. The upgrade maths is exact ($11,600 a year to Plus, $42,000 to Pro), the first $500 costs you $45.50 in total fees, and the two catches — fee stacking and closure enforcement — are both knowable before you build. For a beginner selling original downloads, that is the best default we have found. Sell the first $500, and let outgrowing the free plan be the good problem it is supposed to be.
+  </p>
+  <p>
+    <a href={payhipUrl} target="_blank" rel="noopener noreferrer"><strong>Try Payhip free &rarr;</strong></a> — $0 to start, every feature unlocked, and the tax admin handled for the EU, UK, US and Canada.
+  </p>
+  <p>
+    <a href={systemeAffiliateUrl} target="_blank" rel="sponsored nofollow"><strong>Try Systeme.io free &rarr;</strong></a> — the free all-in-one alternative, if your product is really the front door to courses, coaching and an email list.
+  </p>
+</ArticleLayout>
+
+<style>
+  .verdict-container {
+    margin: 1.5rem 0 2.25rem;
+  }
+
+  .best-for-box {
+    background-color: var(--bg-surface);
+    border: 2px solid var(--accent-primary);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+  }
+
+  .verdict-ribbon {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.9rem;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+  }
+
+  .ribbon-badge {
+    background-color: var(--accent-primary);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.25rem 0.65rem;
+    border-radius: 4px;
+  }
+
+  .rating-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    background-color: #FEF3C7;
+    color: #92400E;
+    border: 1px solid #FDE68A;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.84rem;
+  }
+
+  .star {
+    color: #D97706;
+  }
+
+  .verdict-header {
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .tool-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--text-primary);
+  }
+
+  .tool-title a {
+    color: var(--text-primary);
+    text-decoration: none;
+  }
+
+  .tool-title a:hover {
+    color: var(--accent-primary);
+    text-decoration: underline;
+  }
+
+  .verdict-specs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    padding-top: 1.15rem;
+  }
+
+  .spec-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background-color: var(--bg-primary);
+    padding: 0.75rem 0.9rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+  }
+
+  .spec-item.highlight {
+    background-color: var(--bg-accent-subtle);
+    border-color: #A7F3D0;
+  }
+
+  .spec-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+
+  .spec-item.highlight .spec-label {
+    color: var(--accent-primary);
+  }
+
+  .spec-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    line-height: 1.4;
+  }
+
+  .verdict-cta-after {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .verdict-cta-btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.98rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .pros-cons-section {
+    margin: 1.25rem 0 2.25rem;
+  }
+
+  .pros-cons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.25rem;
+  }
+
+  .pc-box {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .pros-box {
+    border-top: 4px solid var(--accent-emerald);
+  }
+
+  .cons-box {
+    border-top: 4px solid var(--accent-red);
+  }
+
+  .pc-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .pc-header h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-primary);
+  }
+
+  .pc-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .pros-icon {
+    background-color: #D1FAE5;
+    color: #065F46;
+  }
+
+  .cons-icon {
+    background-color: #FEE2E2;
+    color: #991B1B;
+  }
+
+  .pc-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .pc-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin-bottom: 0.85rem;
+    font-size: 0.96rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+  }
+
+  .pc-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  .pc-bullet {
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.4;
+    flex-shrink: 0;
+  }
+
+  .pro-bullet {
+    color: var(--accent-emerald);
+  }
+
+  .con-bullet {
+    color: var(--accent-red);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1.25rem 0 2rem;
+  }
+
+  .faq-item {
+    background-color: var(--bg-surface);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1.08rem;
+    color: var(--text-primary);
+  }
+
+  .faq-item p {
+    margin: 0;
+    font-size: 0.98rem;
+  }
+
+  @media (max-width: 680px) {
+    .pros-cons-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
